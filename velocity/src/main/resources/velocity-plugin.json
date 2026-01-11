@@ -1,0 +1,10 @@
+{
+  "id": "mavenbridge",
+  "name": "MavenBridge",
+  "version": "1.0.0",
+  "description": "A bridge plugin for running Apache Maven on Velocity",
+  "authors": [
+    "vanes430"
+  ],
+  "main": "github.vanes430.mavenbridge.velocity.MavenBridgeVelocity"
+}

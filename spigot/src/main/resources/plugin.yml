@@ -1,0 +1,10 @@
+name: MavenBridge
+version: 1.0.0
+main: github.vanes430.mavenbridge.spigot.MavenBridgeSpigot
+api-version: 1.13
+folia-supported: true
+commands:
+  mvn:
+    description: Run Maven commands
+    permission: mavenbridge.admin
+    usage: /mvn cmd <args...> [path]
